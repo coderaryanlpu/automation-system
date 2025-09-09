@@ -1,0 +1,2 @@
+Add your face images in data/faces/<label>/image1.jpg etc.
+Put trained models in data/models/ after training.

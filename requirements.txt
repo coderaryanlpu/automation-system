@@ -1,0 +1,6 @@
+opencv-python
+numpy
+selenium
+pythonnet ; platform_system == 'Windows'
+pyyaml
+pillow
